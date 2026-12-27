@@ -44,7 +44,7 @@ The suite lives in [promptfooconfig.yaml](./promptfooconfig.yaml).
 The saved run finished with **20 passed, 0 failed, and 0 errors**.
 
 - [Interactive Promptfoo report](https://www.promptfoo.app/eval/eval-VQO-2026-12-27T10:03:40) (access depends on Promptfoo sharing permissions)
-- [HTML summary](./reports/index.html)
+- [HTML summary](https://sarfarazkalyani.github.io/gen-ai-promptfoo-evaluation/reports/)
 
 ## Documented finding
 
